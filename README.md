@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/getterbyte-lockup-dark.png" width="640" alt="GetterByte">
+  <img src="assets/getterbyte-lockup-dark.jpeg" width="640" alt="GetterByte">
 </p>
 
 <p align="center">
